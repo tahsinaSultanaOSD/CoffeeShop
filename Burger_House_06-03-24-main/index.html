@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <title>Web Design Mastery | Coffeeshop</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav>
+        <div class="nav__header">
+          <div class="nav__logo">
+            <a href="#">
+              <img
+                src="logo.png"
+                alt="logo"
+                class="nav__logo-dark"
+              />
+              <img
+                src="coffee-shop-logo-D92C9F5E83-seeklogo.com.png"
+                alt="logo"
+                class="nav__logo-white"
+              />
+            </a>
+          </div>
+          <div class="nav__menu__btn" id="menu-btn">
+            <i class="ri-menu-line"></i>
+          </div>
+        </div>
+        <section class="search_area">
+          <form class="search_form" action="search_results.html" method="get">
+              <input type="text" name="search" placeholder="Search " class="search_input">
+              <button  type="submit" class="search_button"><i class="fa-solid fa-search"></i> </button>
+          </form>
+      </section>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#special">SPECIAL</a></li>
+          <li><a href="#menu">MENU</a></li>
+          <li><a href="#event">ABOUT US</a></li>
+          <li><a href="#contact">CONTACT US</a></li>
+        </ul>
+      </nav>
+      <div class="section__container header__container" id="home">
+        <div class="header__image">
+          
+        </div>
+        <div class="header">
+          <h1 style="color: aliceblue;">FRESH COFFEE IN <br>THE MORNING</h1>
+          <p style="color: antiquewhite;">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat tenetur quisquam ipsa nobis, voluptate omnis laudantium esse eveniet maiores aliquid, incidunt reprehenderit neque dolorem quae fugit hic amet atque voluptatum.</p>
+         <br>
+          
+          <button>Get It Now</button>
+        
+        </div>
+      </div>
+      
+    </header>
+
+    <section class="section__container banner__container" id="special">
+      <div class="banner__card">
+        <p>TRY IT OUT TODAY</p>
+        <h4>MOST POPULAR COFFEE</h4>
+      </div>
+      <div class="banner__card">
+        <p>TRY IT OUT TODAY</p>
+        <h4>MORE FLAVOR<br />MORE AROMA</h4>
+      </div>
+      <div class="banner__card">
+        <p>TRY IT OUT TODAY</p>
+        <h4>FRESH & HOT</h4>
+      </div>
+    </section>
+
+    <section class="section__container order__container" id="menu">
+      <h3 style="color: brown;">ALWAYS FRESHLY BREWED</h3>
+      <h2 style="color: brown;" class="section__header">CHOOSE & ENJOY</h2>
+      <p class="section__description">
+        Whether you crave a classic espresso or a bold cold brew, this is where
+        your coffee journey begins. Indulge in each sip as you explore a wide variety of blends and flavors.
+      </p>
+      <div class="order__grid">
+        <div class="order__card">
+          <img src="cold-beverages.png" alt="order" />
+          <h4>Espresso</h4>
+          <p>
+            Experience the robust and intense flavors of our classic espresso, a timeless favorite for coffee lovers.
+          </p>
+          <button class="btn">ORDER NOW</button>
+        </div>
+        <div class="order__card">
+          <img src="hot-beverages.png" alt="order" />
+          <h4>Latte</h4>
+          <p>
+            Indulge in the smooth and creamy goodness of our latte, crafted to perfection with a blend of milk and coffee.
+          </p>
+          <button class="btn">ORDER NOW</button>
+        </div>
+        <div class="order__card">
+          <img src="pngtree-free-photo-black-coffee-in-a-cup-png-image_12895363.png" alt="order" />
+          <h4>Cold Brew</h4>
+          <p>
+            Refresh yourself with our cold brew, a smooth and refreshing coffee experience perfect for any time of day.
+          </p>
+          <button class="btn">ORDER NOW</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container event__container" id="event">
+      <div class="event__content">
+        <div class="event__image">
+          <img src="about-image.jpg" alt="event" />
+        </div>
+        <div class="event__details">
+          <h3>HOW WE STARTED</h3>
+          <h2 style="color: brown;" class="section__header">ABOUT US</h2>
+          <p class="section__description">
+            Our coffee shop is a community space where coffee enthusiasts gather to share their love for exceptional coffee. Join us for exclusive tastings, events, and workshops as we celebrate the art of coffee brewing.
+          </p>
+          <button class="btn" onclick="window.location.href='about.html'">Learn More</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation" id="contact">
+      <div class="section__container reservation__container">
+        <h3>CONTACT FORM</h3>
+        <h2 style="color: brown;" class="section__header">GIVE YOUR INFO</h2>
+
+        <div class="Contact_col">
+          <div class="addr_part">
+            <div class="input_part">
+              <h2 style="font-family: 'Times New Roman', Times, serif;"><i>Contact Us</i></h2>
+              <div class="input_group">
+                <i class="fa-solid fa-user icon"></i>
+                <input class="pd" type="text" placeholder="Name">
+              </div>
+              <br>
+              <div class="input_group">
+                <i class="fa-solid fa-envelope icon"></i>
+                <input class="pd" type="email" placeholder="Email">
+              </div>
+              <br>
+              <textarea placeholder="Note(Optional):"></textarea>
+              <br><br>
+              <input  class="btn_s" type="submit" value="Confirm">
+              <br><br>
+              <!-- Call Us button -->
+              <a href="tel:+1234567890" class="call_us">
+                <i class="fa-solid fa-phone"></i> Call Now
+              </a>
+            </div>
+          </div>
+        </div>
+        
+
+              
+
+          </div>
+          
+
+      </div>
+      <img
+        src="main.png"
+        alt="reservation"
+        class="reservation__bg-1"
+      />
+      <img
+        src="coffee-hero-section.png"
+        alt="reservation"
+        class="reservation__bg-2"
+      />
+    </section>
+
+    <footer class="footer">
+      <div class="section__container footer__container">
+        <div class="footer__logo">
+          <img src="coffee-shop-logo-D92C9F5E83-seeklogo.com.png" alt="logo" />
+        </div>
+        <div class="footer__content">
+          <p>
+            Welcome to our coffee shop, where passion for quality coffee and a warm atmosphere come together.
+             Our story is one of dedication to brewing the perfect cup, sourcing the finest beans, and creating a cozy space for our community.
+          </p>
+          <div>
+            <ul class="footer__links">
+              <li>
+                <span><i class="ri-map-pin-2-fill"></i></span>
+                MG Road, Bangalore, 500089
+              </li>
+              <li>
+                <span><i class="ri-mail-fill"></i></span>
+                info@coffeeshop.com
+              </li>
+            </ul>
+            <div class="footer__socials">
+              <a href="#"><i class="ri-facebook-circle-fill"></i></a>
+              <a href="#"><i class="ri-instagram-fill"></i></a>
+              <a href="#"><i class="ri-twitter-fill"></i></a>
+              <a href="#"><i class="ri-whatsapp-fill"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <p>Copyright © 2024 Web Design Mastery. All rights reserved.</p>
+      </div>
+    </footer>
+
+    
+  </body>
+</html>
